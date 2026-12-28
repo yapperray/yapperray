@@ -2,7 +2,7 @@
   <img src="assets/banner.png" alt="yapperray" width="100%" />
 </div>
 
-<h3 align="center">hey, i build things close to the metal on windows.</h3>
+<h3 align="center">hey, i build things that come to my mind.</h3>
 
 <p align="center">
   <a href="https://github.com/yapperray/rayclient"><img src="https://img.shields.io/badge/C%2B%2B-20-4894ff?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++20" /></a>
